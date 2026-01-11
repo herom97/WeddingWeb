@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Dream</title>
+    <link rel="stylesheet" href="css/Page2.css" type="text/css">
+</head>
+<body>
+    <header>
+        <div class="background">
+            <img src="images/page2.jpg" class="page2" alt="Background Image">
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <h1>COME TRUE</h1>
+            <h3>CHAPTER TWO</h3>
+        </div>
+        
+         <!-- Here is the code for the navigation bar, when you click on the different titles like "wedding dress", the page will take you the exact place where we have written about the wedding dress-->
+    <nav class="navbar">
+        <ul>
+            <li>
+                <a href="#">
+                    <img src="images/navbarIcon.png" alt="Navigation Bar Icon" class="icon-submenu-distance">
+                </a>
+                <ul id="submenu">
+                    <li><a class="icon-submenu-distance" href="#wedding-dress">WEDDING DRESS</a></li>
+                    <li><a href="#wedding-location">WEDDING LOCATION</a></li>
+                    <li><a href="#wedding-car">WEDDING CAR</a></li>
+                    <li><a href="#wedding-decor">WEDDING DECOR</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+            <!-- This code is for the arrow you can see in the center of the page-->
+        <div class="scroll-arrow">
+            <span class="arrow">&#9660;</span>
+        </div>
+
+        <!-- Here is the code for the pictures we chose and the text written for each pictures. We also connected each pictures with the navigation bar through an ID, like "wedding-dress"-->
+        <div class="image-text-dress">
+            <img src="images/dress.jpg" id="wedding-dress" class="dress" alt="Wedding Dress Image">
+            <div class="text1">
+                <h2>A piece of magic, by Danielle Frankel</h2>
+                <p>I fell in love with the Noa Bridal Dress the moment I laid eyes on it.
+                It's like a love story told through fabric, with every stitch whispering secrets of timeless beauty.
+                In my dream wedding dress by Danielle Frankel, I am not just a bride; I am a vision of love, beauty, and the promise of forever.
+                It is a dress that captures the essence of my dreams and makes me feel like the most radiant and cherished bride in the world.</p>
+            </div>
+        </div>
+
+        <div class="image-text-venue">
+            <img src="images/venue.jpg" id="wedding-location" class="venue" alt="Wedding Venue Image">
+            <div class="text2">
+                <h2>Wedding at Belmond Villa San Michele</h2>
+                <p>In the heart of Tuscany, where rolling hills meet the azure sky and the air is filled with the scent of romance,
+                our dream is about to take flight. Imagine lush gardens as our aisle, centuries-old frescoes as our backdrop,
+                and the gentle rustle of olive trees as our serenade. This is the place where dreams come true, and we are just moments away from stepping into our own fairy tale.
+                We are writing our own love story, and Belmond Villa San Michele is the perfect opening chapter.</p>
+            </div>
+        </div>
+
+        <div class="image-text-car">
+            <img src="images/car.jpg" id="wedding-car" class="car" alt="Wedding Car Image">
+            <div class="text3">
+                <h2>The 1966 White Mustang</h2>
+                <p>My heart races with excitement as I envision the most iconic detail of my wedding day, the 1966 White Mustang with its captivating red interior. 
+                This vintage beauty will be more than just a car; it will be a symbol of timeless love and classic elegance. As I step into this piece of automotive history,
+                I'll feel like I've been transported to a bygone era, where romance thrived on the open road and adventure awaited around every bend.
+                The Mustang's sleek curves and bold charisma will perfectly complement the beginning of our new journey together.</p>
+            </div>
+        </div>
+
+        <div class="image-text-theme">
+            <img src="images/theme.jpg" id="wedding-decor" class="theme" alt="Wedding Decor Image">
+            <div class="text4">
+                <h2>A Garden Of Love</h2>
+                <p>In the heart of Tuscany, our dream wedding theme is a magical garden of love. Pink and white blossoms like roses, peonies, and hydrangeas will enchant the scene.
+                Ivy-covered archways and chandeliers will add a fairytale touch. Guests will dine under the stars, surrounded by candlelight,
+                symbolizing our pure love and hope for the future.</p>
+            </div>
+        </div>
+
+        <!-- Pictures of bubbles. Here we have two class names in one element, so we can style them separately --> 
+        <div class="flower img">
+            <img src="images/flower.png" alt="Flower Image">
+            <img src="images/flower.png" alt="Flower Image">
+            <img src="images/flower.png" alt="Flower Image">
+            <img src="images/flower.png" alt="Flower Image">
+            <img src="images/flower.png" alt="Flower Image">
+            <img src="images/flower.png" alt="Flower Image">
+            <img src="images/flower.png" alt="Flower Image">
+            <img src="images/flower.png" alt="Flower Image">
+        </div>
+    </main>
+
+
+    <!-- This is the code for the left side arrow on the left side on the page. When you click on the arrow, it will take you back to page1 -->
+    <div>
+        <a href="Page1.html">
+            <img src="images/LeftSideArrow.png" alt="Go To Page 1" class="left-side-arrow">
+        </a>
+    </div>
+
+    <!--This is the contact information at the bottown of the page -->
+    <footer>
+        <div class="contact-info">
+            <p>Email: Weddingdreams@outlook.com</p>
+            <p>Phone: +47 12345678</p>
+            <p>Address: Chr. Krohgs gate 32, 0186 Oslo</p>
+        </div>
+    </footer>
+
+    <!-- This is the code for the music -->
+    <audio autoplay>
+        <source src="audio/lofi.piano.mp3" type="audio/mpeg">
+    </audio>
+</body>
+</html>
